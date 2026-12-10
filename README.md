@@ -78,6 +78,15 @@ Me importa llevar las ideas hasta producción con buena arquitectura, interfaces
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4>🧭 <a href="https://github.com/Dani-Ps/career-os">career-os</a> &nbsp;<sup><code>Open Source</code></sup></h4>
+      <p>Sistema operativo <em>local-first</em> multiagente (sin dependencias) para auditar capacidades reales, sincronizar actividad Git/Markdown y validar decisiones profesionales en la era de la IA manteniendo tus datos 100% privados en local.</p>
+      <p>
+        <code>Node.js</code> <code>AI Agents</code> <code>Claude Code</code> <code>Obsidian</code> <code>Privacy-First</code>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
