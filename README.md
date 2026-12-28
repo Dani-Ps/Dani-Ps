@@ -39,7 +39,7 @@ Me importa llevar las ideas hasta producción con buena arquitectura, interfaces
 
 - ⚡ **Construyendo [Oxel](https://oxel.app) ([@oxelos](https://github.com/oxelos))** — SaaS para hostelería en España sobre arquitectura monorepo (`Turborepo` + `pnpm`) con **Cloudflare Workers**, **Hono** y **Supabase**.
 - 🍽️ **Desarrollando [GastroAI](https://gastroai.es)** — plataforma SaaS con IA para restaurantes: cartas digitales, gestión de reservas, panel de control y atención automatizada omnicanal.
-- 🤖 **Agentes de IA & Developer Tooling** — diseño de flujos con LLMs (cloud y modelos locales), servidores **MCP** y herramientas internas para acelerar el desarrollo de software.
+- 🤖 **Agentes de IA & Developer Tooling** — diseño de flujos con LLMs (cloud y modelos locales), servidores **MCP** y herramientas abiertas como [dps-os](https://github.com/Dani-Ps/dps-os) para trabajar con agentes sobre código y Markdown.
 
 ---
 
@@ -79,11 +79,18 @@ Me importa llevar las ideas hasta producción con buena arquitectura, interfaces
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h4>🧭 <a href="https://github.com/Dani-Ps/career-os">career-os</a> &nbsp;<sup><code>Open Source</code></sup></h4>
       <p>Sistema operativo <em>local-first</em> multiagente (sin dependencias) para auditar capacidades reales, sincronizar actividad Git/Markdown y validar decisiones profesionales en la era de la IA manteniendo tus datos 100% privados en local.</p>
       <p>
         <code>Node.js</code> <code>AI Agents</code> <code>Claude Code</code> <code>Obsidian</code> <code>Privacy-First</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🗂️ <a href="https://github.com/Dani-Ps/dps-os">dps-os</a> &nbsp;<sup><code>Open Source</code></sup></h4>
+      <p>Vault de <strong>Obsidian</strong> y arnés portable de agentes de IA (cero dependencias, sin base de datos) configurable por proyecto con Markdown, hooks de Git y soporte para Claude Code, Antigravity, Codex u OpenCode.</p>
+      <p>
+        <code>Node.js</code> <code>Obsidian</code> <code>Claude Code</code> <code>Antigravity</code> <code>Markdown</code>
       </p>
     </td>
   </tr>
