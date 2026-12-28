@@ -55,6 +55,22 @@ Me importa llevar las ideas hasta producción con buena arquitectura, interfaces
       </p>
     </td>
     <td width="50%" valign="top">
+      <h4>🧭 <a href="https://github.com/Dani-Ps/career-os">career-os</a> &nbsp;<sup><code>Open Source</code></sup></h4>
+      <p>Sistema operativo <em>local-first</em> multiagente (sin dependencias) para auditar capacidades reales, sincronizar actividad Git/Markdown y validar decisiones profesionales en la era de la IA manteniendo tus datos 100% privados en local.</p>
+      <p>
+        <code>Node.js</code> <code>AI Agents</code> <code>Claude Code</code> <code>Obsidian</code> <code>Privacy-First</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🗂️ <a href="https://github.com/Dani-Ps/dps-os">dps-os</a> &nbsp;<sup><code>Open Source</code></sup></h4>
+      <p>Vault de <strong>Obsidian</strong> y arnés portable de agentes de IA (cero dependencias, sin base de datos) configurable por proyecto con Markdown, hooks de Git y soporte para Claude Code, Antigravity, Codex u OpenCode.</p>
+      <p>
+        <code>Node.js</code> <code>Obsidian</code> <code>Claude Code</code> <code>Antigravity</code> <code>Markdown</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h4>🍽️ <a href="https://gastroai.es">GastroAI</a> &nbsp;<sup><code>Producción</code></sup></h4>
       <p>Plataforma inteligente para restaurantes que une cartas digitales interactivas, reservas, analítica y automatización con IA (WhatsApp / Meta).</p>
       <p>
@@ -75,22 +91,6 @@ Me importa llevar las ideas hasta producción con buena arquitectura, interfaces
       <p>Plantilla base para construir microservicios desde cero en el ecosistema Java moderno, pensada como punto de partida limpio y extensible.</p>
       <p>
         <code>Java 21</code> <code>Spring Boot</code> <code>Maven</code>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🧭 <a href="https://github.com/Dani-Ps/career-os">career-os</a> &nbsp;<sup><code>Open Source</code></sup></h4>
-      <p>Sistema operativo <em>local-first</em> multiagente (sin dependencias) para auditar capacidades reales, sincronizar actividad Git/Markdown y validar decisiones profesionales en la era de la IA manteniendo tus datos 100% privados en local.</p>
-      <p>
-        <code>Node.js</code> <code>AI Agents</code> <code>Claude Code</code> <code>Obsidian</code> <code>Privacy-First</code>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🗂️ <a href="https://github.com/Dani-Ps/dps-os">dps-os</a> &nbsp;<sup><code>Open Source</code></sup></h4>
-      <p>Vault de <strong>Obsidian</strong> y arnés portable de agentes de IA (cero dependencias, sin base de datos) configurable por proyecto con Markdown, hooks de Git y soporte para Claude Code, Antigravity, Codex u OpenCode.</p>
-      <p>
-        <code>Node.js</code> <code>Obsidian</code> <code>Claude Code</code> <code>Antigravity</code> <code>Markdown</code>
       </p>
     </td>
   </tr>
